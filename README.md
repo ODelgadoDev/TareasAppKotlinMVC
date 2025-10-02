@@ -88,4 +88,4 @@ Profesor: Mtro. Enrique Mascote
 •	Android Developers. (s. f.). Guía de componentes de IU: RecyclerView. Google. Recuperado de https://developer.android.com/guide/topics/ui/layout/recyclerview
 •	Kotlin Lang. (s. f.). Data classes y sealed classes en Kotlin. JetBrains. Recuperado de https://kotlinlang.org/docs/data-classes.html y https://kotlinlang.org/docs/sealed-classes.html
 •	Mascote, E. (2025). tuto-dapps [Repositorio GitHub]. GitHub. Recuperado de https://github.com/EnriqueMascote/tuto-dapps
-•	Mascote, E. (2025). Clase de Diseño de Aplicaciones – Evidencia MVC. Moodle UTCH. Material didáctico interno.
+•	Mascote, E. (2025). Clase de Diseño de Aplicaciones – Evidencia MVC. Moodle UTCH. Material didáctico interno.pwd
